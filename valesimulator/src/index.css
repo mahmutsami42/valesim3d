@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html, body, #root { height: 100%; margin: 0; background: #020617; }
+body { font-family: "Segoe UI", Inter, system-ui, -apple-system, Roboto, sans-serif; overflow: hidden; }
+canvas { outline: none; }
+@keyframes slide { from { transform: translateY(-60%); opacity: 0.2; } to { transform: translateY(0); opacity: 1; } }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #fcd34d; outline-offset: 2px; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 6px; }
